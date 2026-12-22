@@ -51,6 +51,24 @@ Hacker News에도 최근 모델의 글이 너무 빽빽하고, 주어가 빠지�
 
 반대 방향의 문제도 있습니다. 원어를 한글 소리로 옮긴 "프리앰블"도 preamble로 아는 독자에게는 낯섭니다. 그렇다고 모든 용어를 영어로 쓰라는 뜻은 아닙니다. 운영체제, 암호화, 취약점처럼 한국어로 굳은 말은 한국어가 자연스럽습니다. 한국어 교정 도구 im-not-ai도 표준 기술 용어의 기계적 직역을 금지하면서, 일반 독자용 글에서는 한국어가 나을 수 있다고 설명합니다. [3]
 
+#### 해결 기준: 판교어
+
+판교어는 한국 IT 업계에서 영어 단어를 한국어 문장에 섞어 쓰는 말투입니다. 기술 용어를 번역할지 판단할 때 "한국 개발자가 업무 대화에서 이 말을 원어로 하는가?"를 물으면 과잉 번역을 대부분 걸러낼 수 있습니다.
+
+판교어를 전부 따르지는 않습니다. 판교어에는 기술 용어와 업무 표현이 섞여 있고, 업무 표현은 허세나 영어 남용이라는 비판도 받습니다. [7] [8]
+
+| 구분 | 예 | 처리 |
+| --- | --- | --- |
+| 기술 용어 | deploy, commit, token, rollback | 영어 원어로 쓴다 |
+| 업무 표현 | align, lean, develop(발전시키다) | 한국어로 쓴다 |
+| 일상어 | needs, detail, care | 한국어로 쓴다 |
+
+둘을 나누는 기준은 뜻의 정확성입니다. rollback은 정해진 동작을 가리키므로 "되돌리기"로 바꾸면 뜻이 넓어집니다. align은 "의견을 맞추다"로 바꿔도 잃는 뜻이 거의 없습니다.
+
+판교어는 "얼라인"처럼 한글 소리로 적는 경우가 많지만, 이 저장소에서는 기술 용어를 영어 철자로 적습니다. 그래야 문서와 오류 메시지를 바로 검색할 수 있습니다.
+
+UE나 gNB 같은 통신 용어는 판교어라고 부르기 어렵지만 같은 기준을 적용합니다. 그 분야의 실무자가 쓰는 이름을 따르면 됩니다.
+
 ### 1.3 설명 없는 조어와 약칭
 
 근거: 지적, 관찰
@@ -242,3 +260,5 @@ im-not-ai의 비교에서 사람 글 24편에는 0회, AI 글 24편에는 27회 
 4. [Hacker News 토론](https://news.ycombinator.com/item?id=49375996). 개인 의견을 모은 자료입니다.
 5. 위키백과 편집자들의 Signs of AI writing. 원문 페이지를 열지 못해 [FlowingData](https://flowingdata.com/2025/10/20/signs-of-ai-writing-on-wikipedia/), [TechCrunch](https://techcrunch.com/2025/11/20/the-best-guide-to-spotting-ai-writing-comes-from-wikipedia/), [Beutler Ink](https://www.beutlerink.com/blog/how-to-spot-ai-writing)의 소개 글로 확인했습니다.
 6. [Adam Junsuk Lee의 LinkedIn 글](https://kr.linkedin.com/in/adam-junsuk-lee). 한국어 글을 교정한 개인 경험입니다. 검색 결과에 나온 일부만 확인했습니다.
+7. [판교 사투리를 배워봅시다](https://brunch.co.kr/@sjpark/90), brunch. 판교어의 예시와 비판을 담은 개인 글입니다.
+8. [판교어에 대한 잡담](https://damoang.net/free/1864825), 다모앙. 영어 남용이라는 비판과 직종별 용어는 번역하면 뜻이 달라진다는 의견이 함께 있는 토론입니다.
